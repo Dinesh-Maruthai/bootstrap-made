@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  color: rgb(0, 53, 114);
+  font-family: 'Roboto',sans-serif;
+}
+#logo {
+  width: 170px;
+  height: 21px;
+}
+.nav-bar {
+  border-radius: 20px;
+  padding: 10px 20px;
+  background-color: rgba(240, 248, 255, 0.548);
+  display: flex;
+  justify-content: space-between;
+  position: fixed;
+  left: 6%;
+  right: 6%;
+  top: 10px;
+  box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.096);
+}
+nav {
+  display: flex;
+  gap: 30px;
+}
+nav > * {
+list-style: none;
+font-size: 14px;
+}
+
+nav > li >a:hover {
+  color: rgb(4, 107, 197);
+}
+a {
+  text-decoration: none;
+  color: rgb(6, 43, 84);
+}
+.search-box {
+  display: flex;
+  justify-content: space-evenly;
+  border: 1px solid rgba(0, 0, 0, 0.322) ;
+  border-radius: 18px;
+  padding-right: 10px;
+  height: 25px;
+  box-sizing: border-box;
+  width: 180px;
+}
+
+.search-icon {
+  height: 10px;
+  
+}
+
+input:focus {
+  outline: none;
+  padding-left: 10px;
+  
+}
+input::placeholder {
+  padding-left: 11.5px;
+  font-size: 12px;
+}
